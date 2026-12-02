@@ -41,6 +41,7 @@ Feel free to join this project — [OSINT For Countries V2.0](https://github.com
 - [Societe Ninja](https://www.societe.ninja). Free public company information. Custom search
 - - [North Data](https://www.northdata.com/) — North Data covers company data in France.
 - [Tesari First Resort](https://tesari.ai/) — It is a paid platform that offers a Tech for Good (Community Impact) Programme for OSINT practitioners and journalists.
+- [Sirenic](https://api.sirenic.eu/en), third-party company data API built on the official registers (INSEE Sirene, INPI RNE, BODACC, VIES). Free company search by name or SIREN, no registration; officers, filed accounts and sanctions screening need a free API key (registration by email) or pay per call.
 
 ## Maps
 - [Cadastral map](https://cadastre.data.gouv.fr/), very useful to quickly check the reference of a specific parcel.
